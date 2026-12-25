@@ -1,0 +1,323 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2021 第一屆男人行 · 機車環島</title><style>body{margin:0;font-family:"Noto Serif TC",serif;background:#f6f1e7;color:#26303a}header{height:84vh;background:url(images/moto-249.jpg) center 42%/cover;display:flex;align-items:flex-end;color:#fff}header div{padding:40px;background:linear-gradient(transparent,rgba(15,35,55,.8));width:100%}h1{font-size:clamp(34px,7vw,64px);margin:0}header p{font-size:18px}nav{position:sticky;top:0;background:#8c2f26ee;padding:10px;text-align:center;z-index:5}nav a{color:#e8f2f8;margin:0 8px;text-decoration:none;font-size:14px}section{max-width:1180px;margin:0 auto;padding:44px 20px}section>p{line-height:1.9;font-size:17px}.date{color:#b03a2e;letter-spacing:2px;font-size:14px}h2{font-size:32px;margin:8px 0}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}figure{margin:0;background:#fff;padding:8px;box-shadow:0 2px 10px rgba(39,65,86,.12)}figure img{width:100%;height:300px;object-fit:cover;cursor:pointer;display:block}figcaption{padding:10px 4px 4px;font-size:15px;line-height:1.6}figcaption span{display:block;color:#999;font-size:12px}.mood{background:#efe3d0}.mood p{font-size:18px;line-height:2}#lb{display:none;position:fixed;inset:0;background:rgba(10,18,28,.95);z-index:50;text-align:center}#lb img{max-width:92vw;max-height:82vh;margin-top:4vh}#lb button{position:absolute;background:none;border:none;color:#fff;font-size:42px;cursor:pointer}#close{top:10px;right:22px}#prev{left:16px;top:45%}#next{right:16px;top:45%}#cap{color:#eee;padding:12px;font-size:16px}
+/* Motion effects v3 (no snow) */
+html{scroll-behavior:smooth}
+header,.hero{position:relative;overflow:hidden}
+header::before{content:"";position:absolute;inset:-6%;background-image:var(--hero,none);background-position:center 30%;background-size:cover;animation:kb 18s ease-in-out infinite alternate;z-index:0}
+header>*{position:relative;z-index:1}
+.hero>img{animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1) translateY(0)}to{transform:scale(1.12) translateY(-2%)}}
+h1{animation:rise 1.2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+#progress{position:fixed;top:0;left:0;height:3px;background:#e08a4c;width:0;z-index:99}
+html.motion figure,html.motion .card{opacity:0;transform:translateY(34px) scale(.98);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease;transform-style:preserve-3d;will-change:transform}
+html.motion figure.in,html.motion .card.in{opacity:1;transform:none}
+figure:hover,.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(0,0,0,.28)}
+figure img,.card img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+figure:hover img,.card:hover img{transform:scale(1.045)}
+.grid,.cards{perspective:900px}
+html.motion section h2,html.motion .ch h2{position:relative;display:inline-block}
+html.motion section h2::after,html.motion .ch h2::after{content:"";position:absolute;left:0;bottom:-6px;height:3px;width:0;background:linear-gradient(90deg,#e08a4c,#f0c040);transition:width 1s cubic-bezier(.2,.7,.2,1) .2s}
+html.motion section h2.in::after,html.motion .ch h2.in::after{width:100%}
+nav a{transition:color .25s}
+nav a.active{color:#ffd9ae;font-weight:700}
+#topBtn{position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:none;background:#274156;color:#fff;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(14px);transition:all .4s ease;z-index:60;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+#topBtn.show{opacity:1;pointer-events:auto;transform:none}
+#topBtn:hover{background:#e08a4c;transform:translateY(-3px)}
+#lb img{animation:zoomin .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes zoomin{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html.motion figure,html.motion .card{opacity:1;transform:none}}
+header::before{background-position:center 42%}</style><script>document.documentElement.classList.add('motion')</script></head><body>
+<header><div><h1>2021 第一屆男人行 · 機車環島</h1><p>2021 年 11 月 5 日 – 11 月 8 日 · 第一屆男人行 · 三位兄弟 · 漂丿少年兄，風裡去</p></div></header>
+<nav><a href="#ch1">11月5日</a><a href="#ch2">11月5日</a><a href="#ch3">11月6日</a><a href="#ch4">11月6日</a><a href="#ch5">11月7日</a><a href="#ch6">11月7日</a><a href="#ch7">11月8日</a><a href="#mood">心情寫照</a></nav>
+<section id="ch1"><div class="date">2021 年 11月5日</div><h2>11月5日 · 出發，風是涼的</h2><p>出發前先拉開布條合照，天還沒全亮，三台機車已經排好。清晨的路帶著涼意，山路、隧道、路口的影子一路往南；巨型草莓前拉一次布條，湖邊觀景台再拉一次，粉花別上頭，笑聲比引擎聲還大。第一天的心情是興奮的——環島這件事，真的開始了。</p><div class="grid"><figure><img src="images/moto-001.jpg" alt="出發前室內拉開紅布條，同行的朋友一起入鏡送行" loading="lazy"><figcaption>出發前室內拉開紅布條，同行的朋友一起入鏡送行<span>出發前</span></figcaption></figure>
+<figure><img src="images/moto-002.jpg" alt="紅布條攤在亮面地磚上，「環島ING」字樣先亮相" loading="lazy"><figcaption>紅布條攤在亮面地磚上，「環島ING」字樣先亮相<span>出發前</span></figcaption></figure>
+<figure><img src="images/moto-003.jpg" alt="白色速克達停在騎樓邊，安全帽擱在座墊後方" loading="lazy"><figcaption>白色速克達停在騎樓邊，安全帽擱在座墊後方<span>2021-11-05 06:30</span></figcaption></figure>
+<figure><img src="images/moto-004.jpg" alt="白車車頭正對鏡頭，清晨廣場還沒什麼人" loading="lazy"><figcaption>白車車頭正對鏡頭，清晨廣場還沒什麼人<span>2021-11-05 06:30</span></figcaption></figure>
+<figure><img src="images/moto-005.jpg" alt="紅黑外套自拍，身後白車與空曠廣場入鏡" loading="lazy"><figcaption>紅黑外套自拍，身後白車與空曠廣場入鏡<span>2021-11-05 06:30</span></figcaption></figure>
+<figure><img src="images/moto-006.jpg" alt="一人露臉一人戴全罩帽，貼著鏡頭笑著合照" loading="lazy"><figcaption>一人露臉一人戴全罩帽，貼著鏡頭笑著合照<span>2021-11-05 06:31</span></figcaption></figure>
+<figure><img src="images/moto-007.jpg" alt="路邊停成一排機車，兄弟們低頭整理裝備" loading="lazy"><figcaption>路邊停成一排機車，兄弟們低頭整理裝備<span>2021-11-05 07:21</span></figcaption></figure>
+<figure><img src="images/moto-008.jpg" alt="早餐店布條下三人自拍，紅外套在最前面" loading="lazy"><figcaption>早餐店布條下三人自拍，紅外套在最前面<span>2021-11-05 07:21</span></figcaption></figure>
+<figure><img src="images/moto-009.jpg" alt="木桌上攤開菜單，兩人低頭滑手機點餐" loading="lazy"><figcaption>木桌上攤開菜單，兩人低頭滑手機點餐<span>2021-11-05 07:26</span></figcaption></figure>
+<figure><img src="images/moto-010.jpg" alt="伸手搭上兄弟肩膀，對著鏡頭笑看菜單" loading="lazy"><figcaption>伸手搭上兄弟肩膀，對著鏡頭笑看菜單<span>2021-11-05 07:26</span></figcaption></figure>
+<figure><img src="images/moto-011.jpg" alt="早餐店櫃檯前點餐，店員忙著招呼客人" loading="lazy"><figcaption>早餐店櫃檯前點餐，店員忙著招呼客人<span>2021-11-05 07:26</span></figcaption></figure>
+<figure><img src="images/moto-012.jpg" alt="儀表板特寫，里程數字停在出發的清晨" loading="lazy"><figcaption>儀表板特寫，里程數字停在出發的清晨<span>2021-11-05 07:30</span></figcaption></figure>
+<figure><img src="images/moto-013.jpg" alt="五個人在機車前拉開布條，出發合照笑得燦爛" loading="lazy"><figcaption>五個人在機車前拉開布條，出發合照笑得燦爛<span>2021-11-05</span></figcaption></figure>
+<figure><img src="images/moto-014.jpg" alt="三位兄弟拉開紅布條，身旁三台機車排開" loading="lazy"><figcaption>三位兄弟拉開紅布條，身旁三台機車排開<span>2021-11-05</span></figcaption></figure>
+<figure><img src="images/moto-015.jpg" alt="清晨山路緩緩左彎，兩旁樹影還帶著涼意" loading="lazy"><figcaption>清晨山路緩緩左彎，兩旁樹影還帶著涼意<span>2021-11-05 08:05</span></figcaption></figure>
+<figure><img src="images/moto-016.jpg" alt="騎士影子落在柏油路上，晨光把人拉得好長" loading="lazy"><figcaption>騎士影子落在柏油路上，晨光把人拉得好長<span>2021-11-05 08:12</span></figcaption></figure>
+<figure><img src="images/moto-017.jpg" alt="路口白色箭頭指向前方，樹影灑滿路面" loading="lazy"><figcaption>路口白色箭頭指向前方，樹影灑滿路面<span>2021-11-05 08:15</span></figcaption></figure>
+<figure><img src="images/moto-018.jpg" alt="紅安全帽騎士停在路口，身旁藍車一起等燈" loading="lazy"><figcaption>紅安全帽騎士停在路口，身旁藍車一起等燈<span>2021-11-05 08:23</span></figcaption></figure>
+<figure><img src="images/moto-019.jpg" alt="隧道燈一盞盞退向身後，出口亮成一團白" loading="lazy"><figcaption>隧道燈一盞盞退向身後，出口亮成一團白<span>2021-11-05 08:39</span></figcaption></figure>
+<figure><img src="images/moto-020.jpg" alt="出隧道迎上山邊彎道，綠意貼著護欄而來" loading="lazy"><figcaption>出隧道迎上山邊彎道，綠意貼著護欄而來<span>2021-11-05 08:39</span></figcaption></figure>
+<figure><img src="images/moto-021.jpg" alt="雙孔隧道口在前方，紅燈亮著先停一停" loading="lazy"><figcaption>雙孔隧道口在前方，紅燈亮著先停一停<span>2021-11-05 08:40</span></figcaption></figure>
+<figure><img src="images/moto-022.jpg" alt="第二段隧道望向出口，遠處透著一點藍光" loading="lazy"><figcaption>第二段隧道望向出口，遠處透著一點藍光<span>2021-11-05 08:41</span></figcaption></figure>
+<figure><img src="images/moto-023.jpg" alt="巨型草莓前三人自拍，有人秀肌肉有人拿紙" loading="lazy"><figcaption>巨型草莓前三人自拍，有人秀肌肉有人拿紙<span>2021-11-05 09:12</span></figcaption></figure>
+<figure><img src="images/moto-024.jpg" alt="三位兄弟在巨型草莓前拉開紅布條合照" loading="lazy"><figcaption>三位兄弟在巨型草莓前拉開紅布條合照<span>2021-11-05 09:18</span></figcaption></figure>
+<figure><img src="images/moto-025.jpg" alt="巨型草莓前五人拉布條合照，陽光正好" loading="lazy"><figcaption>巨型草莓前五人拉布條合照，陽光正好<span>2021-11-05 09:19</span></figcaption></figure>
+<figure><img src="images/moto-026.jpg" alt="小草莓雕塑立在廣場中央，身後高樓掛大螢幕" loading="lazy"><figcaption>小草莓雕塑立在廣場中央，身後高樓掛大螢幕<span>2021-11-05 09:45</span></figcaption></figure>
+<figure><img src="images/moto-027.jpg" alt="小鎮街道樹影斑駁，紅線邊準備再上路" loading="lazy"><figcaption>小鎮街道樹影斑駁，紅線邊準備再上路<span>2021-11-05 09:48</span></figcaption></figure>
+<figure><img src="images/moto-028.jpg" alt="粉花枝椏框住遠方湖面，山巒層層疊著" loading="lazy"><figcaption>粉花枝椏框住遠方湖面，山巒層層疊著<span>2021-11-05 10:15</span></figcaption></figure>
+<figure><img src="images/moto-029.jpg" alt="紅布條掛上觀景欄杆，背後是整片湖光山色" loading="lazy"><figcaption>紅布條掛上觀景欄杆，背後是整片湖光山色<span>2021-11-05 10:16</span></figcaption></figure>
+<figure><img src="images/moto-030.jpg" alt="湖面在群山間展開，草坡上圓樹一棵棵排開" loading="lazy"><figcaption>湖面在群山間展開，草坡上圓樹一棵棵排開<span>2021-11-05 10:20</span></figcaption></figure>
+<figure><img src="images/moto-031.jpg" alt="三人頭上都別了粉花，湊近鏡頭笑成一團" loading="lazy"><figcaption>三人頭上都別了粉花，湊近鏡頭笑成一團<span>2021-11-05 10:28</span></figcaption></figure>
+<figure><img src="images/moto-032.jpg" alt="別著粉花在湖景前自拍，枝椏垂在頭頂上方" loading="lazy"><figcaption>別著粉花在湖景前自拍，枝椏垂在頭頂上方<span>2021-11-05 10:29</span></figcaption></figure>
+<figure><img src="images/moto-033.jpg" alt="粉色落花鋪滿草地，腳步都放輕了" loading="lazy"><figcaption>粉色落花鋪滿草地，腳步都放輕了<span>2021-11-05 10:31</span></figcaption></figure>
+<figure><img src="images/moto-034.jpg" alt="一朵粉花開在枝頭，花心黃白分明" loading="lazy"><figcaption>一朵粉花開在枝頭，花心黃白分明<span>2021-11-05 10:36</span></figcaption></figure>
+<figure><img src="images/moto-035.jpg" alt="路邊停車看手機，另一人扶著安全帽等著" loading="lazy"><figcaption>路邊停車看手機，另一人扶著安全帽等著<span>2021-11-05</span></figcaption></figure></div></section>
+<section id="ch2"><div class="date">2021 年 11月5日</div><h2>11月5日 · 一路吃進台南的夜</h2><p>午間靠小吃補給：英才大麵羹、陳明統爌肉飯，冰也沒少吃。下午天色轉陰，快速道路旁火車經過；傍晚走進日式木造建築群，龍貓坐在長椅上，布條披上肩像披風。導航說沿著縱貫公路還有一小時二十二分，夜裡加油、進飯店放行李，再鑽進台南的夜——牛肉湯、豬心湯，最後居酒屋舉杯，第一晚先慶祝再說。</p><div class="grid"><figure><img src="images/moto-036.jpg" alt="綠底招牌寫著五十年老店，麵羹香先到了" loading="lazy"><figcaption>綠底招牌寫著五十年老店，麵羹香先到了<span>2021-11-05 12:03</span></figcaption></figure>
+<figure><img src="images/moto-037.jpg" alt="不鏽鋼桌邊分碗盛湯，兩人忙著張羅午餐" loading="lazy"><figcaption>不鏽鋼桌邊分碗盛湯，兩人忙著張羅午餐<span>2021-11-05 12:07</span></figcaption></figure>
+<figure><img src="images/moto-038.jpg" alt="青菜肉羹麵端上桌，旁邊小菜也一盤盤排好" loading="lazy"><figcaption>青菜肉羹麵端上桌，旁邊小菜也一盤盤排好<span>2021-11-05 12:07</span></figcaption></figure>
+<figure><img src="images/moto-039.jpg" alt="路邊桌三人自拍，筷子還夾著剛上桌的麵" loading="lazy"><figcaption>路邊桌三人自拍，筷子還夾著剛上桌的麵<span>2021-11-05 12:09</span></figcaption></figure>
+<figure><img src="images/moto-040.jpg" alt="牆上海報寫著陳明統爌肉飯，豬頭標誌醒目" loading="lazy"><figcaption>牆上海報寫著陳明統爌肉飯，豬頭標誌醒目<span>2021-11-05 12:47</span></figcaption></figure>
+<figure><img src="images/moto-041.jpg" alt="爌肉飯配滷蛋白菜上桌，兄弟在旁笑著等開動" loading="lazy"><figcaption>爌肉飯配滷蛋白菜上桌，兄弟在旁笑著等開動<span>2021-11-05 12:48</span></figcaption></figure>
+<figure><img src="images/moto-042.jpg" alt="陳明統爌肉飯店面，米其林必比登紅布條高掛" loading="lazy"><figcaption>陳明統爌肉飯店面，米其林必比登紅布條高掛<span>2021-11-05 12:50</span></figcaption></figure>
+<figure><img src="images/moto-043.jpg" alt="室內兩人各拿一支冰，邊吃邊對鏡頭笑" loading="lazy"><figcaption>室內兩人各拿一支冰，邊吃邊對鏡頭笑<span>2021-11-05</span></figcaption></figure>
+<figure><img src="images/moto-044.jpg" alt="陰天快速道路旁火車經過，雲層壓得低低的" loading="lazy"><figcaption>陰天快速道路旁火車經過，雲層壓得低低的<span>2021-11-05 15:51</span></figcaption></figure>
+<figure><img src="images/moto-045.jpg" alt="傍晚路口騎士在前方，路燈一排伸向遠方" loading="lazy"><figcaption>傍晚路口騎士在前方，路燈一排伸向遠方<span>2021-11-05 15:51</span></figcaption></figure>
+<figure><img src="images/moto-046.jpg" alt="木造老屋前拉布條，三人站在矮牆邊合照" loading="lazy"><figcaption>木造老屋前拉布條，三人站在矮牆邊合照<span>2021-11-05 16:38</span></figcaption></figure>
+<figure><img src="images/moto-047.jpg" alt="石板大道兩旁大樹成蔭，夕陽從葉縫透出來" loading="lazy"><figcaption>石板大道兩旁大樹成蔭，夕陽從葉縫透出來<span>2021-11-05 16:40</span></figcaption></figure>
+<figure><img src="images/moto-048.jpg" alt="林蔭步道上三人拉布條，粉花開滿枝頭" loading="lazy"><figcaption>林蔭步道上三人拉布條，粉花開滿枝頭<span>2021-11-05 16:41</span></figcaption></figure>
+<figure><img src="images/moto-049.jpg" alt="把紅布條披上肩頭，像披風一樣站在門前" loading="lazy"><figcaption>把紅布條披上肩頭，像披風一樣站在門前<span>2021-11-05 16:43</span></figcaption></figure>
+<figure><img src="images/moto-050.jpg" alt="龍貓雕塑陪柴犬坐長椅，小龍貓探出頭來" loading="lazy"><figcaption>龍貓雕塑陪柴犬坐長椅，小龍貓探出頭來<span>2021-11-05 16:45</span></figcaption></figure>
+<figure><img src="images/moto-051.jpg" alt="木屋簷下紅燈籠亮起，窗邊擺著小龍貓" loading="lazy"><figcaption>木屋簷下紅燈籠亮起，窗邊擺著小龍貓<span>2021-11-05 16:45</span></figcaption></figure>
+<figure><img src="images/moto-052.jpg" alt="日式庭園水池映著老屋，石板路一步步跨過去" loading="lazy"><figcaption>日式庭園水池映著老屋，石板路一步步跨過去<span>2021-11-05 16:46</span></figcaption></figure>
+<figure><img src="images/moto-053.jpg" alt="庭園水池邊拉布條，有人還舉手揮了揮" loading="lazy"><figcaption>庭園水池邊拉布條，有人還舉手揮了揮<span>2021-11-05 16:47</span></figcaption></figure>
+<figure><img src="images/moto-054.jpg" alt="兩棟木造老屋之間拉布條，雲層透出晚霞" loading="lazy"><figcaption>兩棟木造老屋之間拉布條，雲層透出晚霞<span>2021-11-05 16:48</span></figcaption></figure>
+<figure><img src="images/moto-055.jpg" alt="導航顯示沿縱貫公路前行，還有一小時二十二分" loading="lazy"><figcaption>導航顯示沿縱貫公路前行，還有一小時二十二分<span>2021-11-05 17:32</span></figcaption></figure>
+<figure><img src="images/moto-056.jpg" alt="夜裡騎進加油站，燈光照亮空曠的車道" loading="lazy"><figcaption>夜裡騎進加油站，燈光照亮空曠的車道<span>2021-11-05 18:31</span></figcaption></figure>
+<figure><img src="images/moto-057.jpg" alt="加油站裡兩人戴著安全帽，車燈亮著比YA" loading="lazy"><figcaption>加油站裡兩人戴著安全帽，車燈亮著比YA<span>2021-11-05</span></figcaption></figure>
+<figure><img src="images/moto-058.jpg" alt="大廳沙發上兩人癱著休息，螢幕光映在地磚" loading="lazy"><figcaption>大廳沙發上兩人癱著休息，螢幕光映在地磚<span>2021-11-05 19:20</span></figcaption></figure>
+<figure><img src="images/moto-059.jpg" alt="夜裡老屋庭院紅棚亮燈，大樹下安安靜靜" loading="lazy"><figcaption>夜裡老屋庭院紅棚亮燈，大樹下安安靜靜<span>2021-11-05 20:09</span></figcaption></figure>
+<figure><img src="images/moto-060.jpg" alt="暖黃燈光的店面掛著泰丼招牌，木門半掩" loading="lazy"><figcaption>暖黃燈光的店面掛著泰丼招牌，木門半掩<span>2021-11-05 20:10</span></figcaption></figure>
+<figure><img src="images/moto-061.jpg" alt="夜市路邊桌三人自拍，碗裡湯還冒著熱氣" loading="lazy"><figcaption>夜市路邊桌三人自拍，碗裡湯還冒著熱氣<span>2021-11-05 20:19</span></figcaption></figure>
+<figure><img src="images/moto-062.jpg" alt="紅底直式招牌寫著阿村第二代牛肉湯" loading="lazy"><figcaption>紅底直式招牌寫著阿村第二代牛肉湯<span>2021-11-05 20:27</span></figcaption></figure>
+<figure><img src="images/moto-063.jpg" alt="夜裡招牌林立，阿文米粿與豬心冬粉亮著燈" loading="lazy"><figcaption>夜裡招牌林立，阿文米粿與豬心冬粉亮著燈<span>2021-11-05 20:29</span></figcaption></figure>
+<figure><img src="images/moto-064.jpg" alt="手拿阿明豬心點菜單，價目一列列看得清楚" loading="lazy"><figcaption>手拿阿明豬心點菜單，價目一列列看得清楚<span>2021-11-05 20:31</span></figcaption></figure>
+<figure><img src="images/moto-065.jpg" alt="豬心湯碗裡薑絲浮著，湯匙已經就定位" loading="lazy"><figcaption>豬心湯碗裡薑絲浮著，湯匙已經就定位<span>2021-11-05 20:49</span></figcaption></figure>
+<figure><img src="images/moto-066.jpg" alt="小吃桌邊兩位兄弟低頭喝湯，碗盤排滿桌面" loading="lazy"><figcaption>小吃桌邊兩位兄弟低頭喝湯，碗盤排滿桌面<span>2021-11-05 20:49</span></figcaption></figure>
+<figure><img src="images/moto-067.jpg" alt="舉起一番搾生啤酒杯，背後布簾畫著麒麟" loading="lazy"><figcaption>舉起一番搾生啤酒杯，背後布簾畫著麒麟<span>2021-11-05 21:13</span></figcaption></figure>
+<figure><img src="images/moto-068.jpg" alt="木桌邊舉杯笑看鏡頭，牆上海報熱熱鬧鬧" loading="lazy"><figcaption>木桌邊舉杯笑看鏡頭，牆上海報熱熱鬧鬧<span>2021-11-05 21:14</span></figcaption></figure>
+<figure><img src="images/moto-069.jpg" alt="綠衣兄弟一手小杯一手酒瓶，向鏡頭敬酒" loading="lazy"><figcaption>綠衣兄弟一手小杯一手酒瓶，向鏡頭敬酒<span>2021-11-05 21:38</span></figcaption></figure>
+<figure><img src="images/moto-070.jpg" alt="三位兄弟圍桌碰杯，第一晚的慶祝正式開始" loading="lazy"><figcaption>三位兄弟圍桌碰杯，第一晚的慶祝正式開始<span>2021-11-05 21:38</span></figcaption></figure></div></section>
+<section id="ch3"><div class="date">2021 年 11月6日</div><h2>11月6日 · 海岸、壽卡，進台東</h2><p>早餐吃飽，飯店門口再拉一次布條。南台灣的陽光明顯暖了起來，便利商店咖啡補給後，路開始貼著海走：礫石海岸、魚形裝置、粉紅桌布的午餐。山路彎了幾彎，「歡迎蒞臨台東」的石柱出現，壽卡鐵馬驛站就在旁邊——進台東了，連廁所標語都讓人笑出來。</p><div class="grid"><figure><img src="images/moto-071.jpg" alt="早餐沙拉、饅頭配咖啡，出發前先吃飽" loading="lazy"><figcaption>早餐沙拉、饅頭配咖啡，出發前先吃飽<span>2021-11-06 06:35</span></figcaption></figure>
+<figure><img src="images/moto-072.jpg" alt="清晨俯瞰市區屋頂與大樓，天空藍得透亮" loading="lazy"><figcaption>清晨俯瞰市區屋頂與大樓，天空藍得透亮<span>2021-11-06 07:10</span></figcaption></figure>
+<figure><img src="images/moto-073.jpg" alt="飯店門口拉開布條，同行的朋友一起合照" loading="lazy"><figcaption>飯店門口拉開布條，同行的朋友一起合照<span>2021-11-06 07:30</span></figcaption></figure>
+<figure><img src="images/moto-074.jpg" alt="飯店門口拉開紅布條，三人準備再上路" loading="lazy"><figcaption>飯店門口拉開紅布條，三人準備再上路<span>2021-11-06 07:30</span></figcaption></figure>
+<figure><img src="images/moto-075.jpg" alt="便利商店咖啡疊成兩杯，補給站短暫停留" loading="lazy"><figcaption>便利商店咖啡疊成兩杯，補給站短暫停留<span>2021-11-06 09:44</span></figcaption></figure>
+<figure><img src="images/moto-076.jpg" alt="三人擠進鏡頭，拿著飲料在窗邊合照" loading="lazy"><figcaption>三人擠進鏡頭，拿著飲料在窗邊合照<span>2021-11-06 10:05</span></figcaption></figure>
+<figure><img src="images/moto-077.jpg" alt="樹影灑滿寬闊路面，藍天下往前騎" loading="lazy"><figcaption>樹影灑滿寬闊路面，藍天下往前騎<span>2021-11-06 10:33</span></figcaption></figure>
+<figure><img src="images/moto-078.jpg" alt="空曠路口停在紅綠燈前，遠山襯著晴空" loading="lazy"><figcaption>空曠路口停在紅綠燈前，遠山襯著晴空<span>2021-11-06 10:51</span></figcaption></figure>
+<figure><img src="images/moto-079.jpg" alt="全罩安全帽自拍，鏡片後的眼睛笑著" loading="lazy"><figcaption>全罩安全帽自拍，鏡片後的眼睛笑著<span>2021-11-06 10:51</span></figcaption></figure>
+<figure><img src="images/moto-080.jpg" alt="寬闊路段車流稀疏，白雲堆在遠山上" loading="lazy"><figcaption>寬闊路段車流稀疏，白雲堆在遠山上<span>2021-11-06 11:06</span></figcaption></figure>
+<figure><img src="images/moto-081.jpg" alt="市區車陣跟著紅色休旅車，招牌林立" loading="lazy"><figcaption>市區車陣跟著紅色休旅車，招牌林立<span>2021-11-06 11:12</span></figcaption></figure>
+<figure><img src="images/moto-082.jpg" alt="白車並排等在市區路口，陽光曬亮車身" loading="lazy"><figcaption>白車並排等在市區路口，陽光曬亮車身<span>2021-11-06 11:12</span></figcaption></figure>
+<figure><img src="images/moto-083.jpg" alt="礫石海岸一路延伸，海面平靜無浪" loading="lazy"><figcaption>礫石海岸一路延伸，海面平靜無浪<span>2021-11-06 11:36</span></figcaption></figure>
+<figure><img src="images/moto-084.jpg" alt="海邊魚形裝置前，三人拉開紅布條合照" loading="lazy"><figcaption>海邊魚形裝置前，三人拉開紅布條合照<span>2021-11-06 11:38</span></figcaption></figure>
+<figure><img src="images/moto-085.jpg" alt="藍色魚形雕塑望向大海，彩色紋路醒目" loading="lazy"><figcaption>藍色魚形雕塑望向大海，彩色紋路醒目<span>2021-11-06 11:39</span></figcaption></figure>
+<figure><img src="images/moto-086.jpg" alt="粉紅桌布邊兩人開吃，一人比手勢一人端飯碗" loading="lazy"><figcaption>粉紅桌布邊兩人開吃，一人比手勢一人端飯碗<span>2021-11-06 12:13</span></figcaption></figure>
+<figure><img src="images/moto-087.jpg" alt="粉紅桌布上青菜、魚湯與炒菜全上桌" loading="lazy"><figcaption>粉紅桌布上青菜、魚湯與炒菜全上桌<span>2021-11-06 12:17</span></figcaption></figure>
+<figure><img src="images/moto-088.jpg" alt="粉紅餐桌邊三人自拍，一人比出勝利手勢" loading="lazy"><figcaption>粉紅餐桌邊三人自拍，一人比出勝利手勢<span>2021-11-06 12:24</span></figcaption></figure>
+<figure><img src="images/moto-089.jpg" alt="山路彎道跟著前車，綠蔭罩住路面" loading="lazy"><figcaption>山路彎道跟著前車，綠蔭罩住路面<span>2021-11-06 13:21</span></figcaption></figure>
+<figure><img src="images/moto-090.jpg" alt="雙黃線山路追著前方機車，樹林夾道" loading="lazy"><figcaption>雙黃線山路追著前方機車，樹林夾道<span>2021-11-06 13:23</span></figcaption></figure>
+<figure><img src="images/moto-091.jpg" alt="「歡迎蒞臨台東」石柱下，三人拉布條合照" loading="lazy"><figcaption>「歡迎蒞臨台東」石柱下，三人拉布條合照<span>2021-11-06 13:26</span></figcaption></figure>
+<figure><img src="images/moto-092.jpg" alt="紅磚壽卡鐵馬驛站立面，機車停在門前" loading="lazy"><figcaption>紅磚壽卡鐵馬驛站立面，機車停在門前<span>2021-11-06 13:27</span></figcaption></figure>
+<figure><img src="images/moto-093.jpg" alt="「尿不到池裡說明你短」，廁所標語笑點一枚" loading="lazy"><figcaption>「尿不到池裡說明你短」，廁所標語笑點一枚<span>2021-11-06 13:28</span></figcaption></figure>
+<figure><img src="images/moto-094.jpg" alt="路邊高塔逆光矗立，陽光在塔頂閃耀" loading="lazy"><figcaption>路邊高塔逆光矗立，陽光在塔頂閃耀<span>2021-11-06 13:29</span></figcaption></figure>
+<figure><img src="images/moto-095.jpg" alt="機車並排停在黃黑護欄邊，山景就在後頭" loading="lazy"><figcaption>機車並排停在黃黑護欄邊，山景就在後頭<span>2021-11-06 13:29</span></figcaption></figure></div></section>
+<section id="ch4"><div class="date">2021 年 11月6日</div><h2>11月6日 · 多良的海，台東的夜</h2><p>沿海公路左邊是山壁、右邊是海，草坡上每個人都跟大海拍了一張。下午到多良火車站，站牌立在海前，紅色列車沿著海岸駛來；傍晚進台東市區，旅館三張單人床先躺平，夜裡照著美食分布圖一家一家吃：寶桑豆花、路邊小吃、夜市燈火，最後在「萬才」居酒屋舉杯，台東的夜，熱鬧又滿足。</p><div class="grid"><figure><img src="images/moto-096.jpg" alt="沿海公路白車在前，左是山壁右邊見海" loading="lazy"><figcaption>沿海公路白車在前，左是山壁右邊見海<span>2021-11-06 13:50</span></figcaption></figure>
+<figure><img src="images/moto-097.jpg" alt="草坡望向礫灘與海，灌木框住海岸線" loading="lazy"><figcaption>草坡望向礫灘與海，灌木框住海岸線<span>2021-11-06 14:00</span></figcaption></figure>
+<figure><img src="images/moto-098.jpg" alt="草地上雙手高舉，身後是整片大海" loading="lazy"><figcaption>草地上雙手高舉，身後是整片大海<span>2021-11-06 14:00</span></figcaption></figure>
+<figure><img src="images/moto-099.jpg" alt="礫灘與浪花橫貫畫面，雲朵點綴藍天" loading="lazy"><figcaption>礫灘與浪花橫貫畫面，雲朵點綴藍天<span>2021-11-06 14:01</span></figcaption></figure>
+<figure><img src="images/moto-100.jpg" alt="草地上只留拍照者的影子，陽光正烈" loading="lazy"><figcaption>草地上只留拍照者的影子，陽光正烈<span>2021-11-06 14:01</span></figcaption></figure>
+<figure><img src="images/moto-101.jpg" alt="站在草坡舉起手機，把海岸收進鏡頭" loading="lazy"><figcaption>站在草坡舉起手機，把海岸收進鏡頭<span>2021-11-06 14:02</span></figcaption></figure>
+<figure><img src="images/moto-102.jpg" alt="海邊草地兩人對話，一人張手比劃著" loading="lazy"><figcaption>海邊草地兩人對話，一人張手比劃著<span>2021-11-06 14:02</span></figcaption></figure>
+<figure><img src="images/moto-103.jpg" alt="倚著海邊小樹站著，墨鏡與背包都上身" loading="lazy"><figcaption>倚著海邊小樹站著，墨鏡與背包都上身<span>2021-11-06 14:05</span></figcaption></figure>
+<figure><img src="images/moto-104.jpg" alt="樹蔭下雙手叉腰，背後是礫灘與海" loading="lazy"><figcaption>樹蔭下雙手叉腰，背後是礫灘與海<span>2021-11-06 14:05</span></figcaption></figure>
+<figure><img src="images/moto-105.jpg" alt="粉紅上衣站在樹下，海風吹亮整片晴空" loading="lazy"><figcaption>粉紅上衣站在樹下，海風吹亮整片晴空<span>2021-11-06 14:06</span></figcaption></figure>
+<figure><img src="images/moto-106.jpg" alt="藍上衣望向遠方，樹影落在草地上" loading="lazy"><figcaption>藍上衣望向遠方，樹影落在草地上<span>2021-11-06 14:07</span></figcaption></figure>
+<figure><img src="images/moto-107.jpg" alt="三人海邊自拍，墨鏡與笑臉擠滿鏡頭" loading="lazy"><figcaption>三人海邊自拍，墨鏡與笑臉擠滿鏡頭<span>2021-11-06 14:07</span></figcaption></figure>
+<figure><img src="images/moto-108.jpg" alt="樹葉縫隙漏下陽光，三人仰頭合照" loading="lazy"><figcaption>樹葉縫隙漏下陽光，三人仰頭合照<span>2021-11-06 14:08</span></figcaption></figure>
+<figure><img src="images/moto-109.jpg" alt="雲層壓低的沿海公路，路面平整筆直" loading="lazy"><figcaption>雲層壓低的沿海公路，路面平整筆直<span>2021-11-06 14:44</span></figcaption></figure>
+<figure><img src="images/moto-110.jpg" alt="高架橋下路口車輛往來，山坡就在旁邊" loading="lazy"><figcaption>高架橋下路口車輛往來，山坡就在旁邊<span>2021-11-06 14:52</span></figcaption></figure>
+<figure><img src="images/moto-111.jpg" alt="「多良火車站」解說牌，站名寫得清楚" loading="lazy"><figcaption>「多良火車站」解說牌，站名寫得清楚<span>2021-11-06 14:59</span></figcaption></figure>
+<figure><img src="images/moto-112.jpg" alt="鐵軌沿海岸延伸，浪花在右側拍岸" loading="lazy"><figcaption>鐵軌沿海岸延伸，浪花在右側拍岸<span>2021-11-06 15:00</span></figcaption></figure>
+<figure><img src="images/moto-113.jpg" alt="列車到站資訊牌旁，海景就在欄杆外" loading="lazy"><figcaption>列車到站資訊牌旁，海景就在欄杆外<span>2021-11-06 15:02</span></figcaption></figure>
+<figure><img src="images/moto-114.jpg" alt="「多良」站牌立在大海前，雲層厚重" loading="lazy"><figcaption>「多良」站牌立在大海前，雲層厚重<span>2021-11-06 15:03</span></figcaption></figure>
+<figure><img src="images/moto-115.jpg" alt="觀景台欄杆邊三人合照，身後雲海相接" loading="lazy"><figcaption>觀景台欄杆邊三人合照，身後雲海相接<span>2021-11-06 15:04</span></figcaption></figure>
+<figure><img src="images/moto-116.jpg" alt="紅色列車沿海駛來，鐵軌切過山腳" loading="lazy"><figcaption>紅色列車沿海駛來，鐵軌切過山腳<span>2021-11-06 15:07</span></figcaption></figure>
+<figure><img src="images/moto-117.jpg" alt="高處俯瞰整段海岸，公路貼著礫灘延伸" loading="lazy"><figcaption>高處俯瞰整段海岸，公路貼著礫灘延伸<span>2021-11-06 15:23</span></figcaption></figure>
+<figure><img src="images/moto-118.jpg" alt="兩人沿藍欄杆步道走來，一人舉手揮舞" loading="lazy"><figcaption>兩人沿藍欄杆步道走來，一人舉手揮舞<span>2021-11-06 15:23</span></figcaption></figure>
+<figure><img src="images/moto-119.jpg" alt="戴黑口罩自拍，身後海岸公路與車流" loading="lazy"><figcaption>戴黑口罩自拍，身後海岸公路與車流<span>2021-11-06 15:24</span></figcaption></figure>
+<figure><img src="images/moto-120.jpg" alt="公路緩緩彎向海邊，雲朵散在藍天裡" loading="lazy"><figcaption>公路緩緩彎向海邊，雲朵散在藍天裡<span>2021-11-06 15:37</span></figcaption></figure>
+<figure><img src="images/moto-121.jpg" alt="斑馬線橫過市區路口，雲層下準備進城" loading="lazy"><figcaption>斑馬線橫過市區路口，雲層下準備進城<span>2021-11-06 16:11</span></figcaption></figure>
+<figure><img src="images/moto-122.jpg" alt="三張單人床的房間裡，兩人整理行李" loading="lazy"><figcaption>三張單人床的房間裡，兩人整理行李<span>2021-11-06 16:32</span></figcaption></figure>
+<figure><img src="images/moto-123.jpg" alt="粉紅上衣大字躺平，騎了一天先放鬆" loading="lazy"><figcaption>粉紅上衣大字躺平，騎了一天先放鬆<span>2021-11-06 16:32</span></figcaption></figure>
+<figure><img src="images/moto-124.jpg" alt="胖貓與小狗壁畫，逗趣表情佔滿牆面" loading="lazy"><figcaption>胖貓與小狗壁畫，逗趣表情佔滿牆面<span>2021-11-06 16:57</span></figcaption></figure>
+<figure><img src="images/moto-125.jpg" alt="夜裡寶桑豆花招牌亮起，機車停滿店門口" loading="lazy"><figcaption>夜裡寶桑豆花招牌亮起，機車停滿店門口<span>2021-11-06 17:53</span></figcaption></figure>
+<figure><img src="images/moto-126.jpg" alt="寶桑豆花桌邊，兩人研究菜單與手機" loading="lazy"><figcaption>寶桑豆花桌邊，兩人研究菜單與手機<span>2021-11-06 17:53</span></figcaption></figure>
+<figure><img src="images/moto-127.jpg" alt="台東夜街燈火一排排，行人站在路邊聊天" loading="lazy"><figcaption>台東夜街燈火一排排，行人站在路邊聊天<span>2021-11-06 17:54</span></figcaption></figure>
+<figure><img src="images/moto-128.jpg" alt="一碗豆花滑嫩登場，白湯匙擱在碗邊" loading="lazy"><figcaption>一碗豆花滑嫩登場，白湯匙擱在碗邊<span>2021-11-06 17:55</span></figcaption></figure>
+<figure><img src="images/moto-129.jpg" alt="兩人站在台東市美食分布圖前找店" loading="lazy"><figcaption>兩人站在台東市美食分布圖前找店<span>2021-11-06 18:03</span></figcaption></figure>
+<figure><img src="images/moto-130.jpg" alt="老東台米苔目店面，木門內客人排隊等候" loading="lazy"><figcaption>老東台米苔目店面，木門內客人排隊等候<span>2021-11-06 18:07</span></figcaption></figure>
+<figure><img src="images/moto-131.jpg" alt="路邊打開小吃袋，兩人低頭準備開吃" loading="lazy"><figcaption>路邊打開小吃袋，兩人低頭準備開吃<span>2021-11-06 18:09</span></figcaption></figure>
+<figure><img src="images/moto-132.jpg" alt="三人夜裡擠著自拍，手裡夾著剛買的小吃" loading="lazy"><figcaption>三人夜裡擠著自拍，手裡夾著剛買的小吃<span>2021-11-06 18:09</span></figcaption></figure>
+<figure><img src="images/moto-133.jpg" alt="小吃店櫃檯菜單高掛，客人坐在木桌邊等餐" loading="lazy"><figcaption>小吃店櫃檯菜單高掛，客人坐在木桌邊等餐<span>2021-11-06 18:13</span></figcaption></figure>
+<figure><img src="images/moto-134.jpg" alt="炸春捲排在青花盤上，綠色沾醬在盤邊" loading="lazy"><figcaption>炸春捲排在青花盤上，綠色沾醬在盤邊<span>2021-11-06 18:22</span></figcaption></figure>
+<figure><img src="images/moto-135.jpg" alt="麵碗與炸物小菜上桌，有人伸筷開動" loading="lazy"><figcaption>麵碗與炸物小菜上桌，有人伸筷開動<span>2021-11-06 18:22</span></figcaption></figure>
+<figure><img src="images/moto-136.jpg" alt="夜市麻辣燙招牌通紅，人潮在攤位前聚集" loading="lazy"><figcaption>夜市麻辣燙招牌通紅，人潮在攤位前聚集<span>2021-11-06 18:46</span></figcaption></figure>
+<figure><img src="images/moto-137.jpg" alt="夜市攤位前三人戴口罩自拍，燈火通明" loading="lazy"><figcaption>夜市攤位前三人戴口罩自拍，燈火通明<span>2021-11-06 18:54</span></figcaption></figure>
+<figure><img src="images/moto-138.jpg" alt="三位兄弟在雜貨攤前戴口罩自拍，貨架滿滿" loading="lazy"><figcaption>三位兄弟在雜貨攤前戴口罩自拍，貨架滿滿<span>2021-11-06 18:54</span></figcaption></figure>
+<figure><img src="images/moto-139.jpg" alt="夜市攤位前兩人自拍，一人揮手打招呼" loading="lazy"><figcaption>夜市攤位前兩人自拍，一人揮手打招呼<span>2021-11-06 19:11</span></figcaption></figure>
+<figure><img src="images/moto-140.jpg" alt="居酒屋櫃上木雕神像與清酒瓶並排" loading="lazy"><figcaption>居酒屋櫃上木雕神像與清酒瓶並排<span>2021-11-06 19:49</span></figcaption></figure>
+<figure><img src="images/moto-141.jpg" alt="夜裡木造店面亮著燈，招牌寫萬才" loading="lazy"><figcaption>夜裡木造店面亮著燈，招牌寫萬才<span>2021-11-06 20:09</span></figcaption></figure>
+<figure><img src="images/moto-142.jpg" alt="三位兄弟圍木桌舉杯，啤酒泡沫滿溢" loading="lazy"><figcaption>三位兄弟圍木桌舉杯，啤酒泡沫滿溢<span>2021-11-06 20:14</span></figcaption></figure>
+<figure><img src="images/moto-143.jpg" alt="三隻酒杯在桌心相碰，筊白筍上桌" loading="lazy"><figcaption>三隻酒杯在桌心相碰，筊白筍上桌<span>2021-11-06 20:18</span></figcaption></figure>
+<figure><img src="images/moto-144.jpg" alt="他一手一杯啤酒，對鏡頭笑得開懷" loading="lazy"><figcaption>他一手一杯啤酒，對鏡頭笑得開懷<span>2021-11-06 20:23</span></figcaption></figure>
+<figure><img src="images/moto-145.jpg" alt="大杯生啤立在串燒旁，他坐直微笑" loading="lazy"><figcaption>大杯生啤立在串燒旁，他坐直微笑<span>2021-11-06 20:23</span></figcaption></figure></div></section>
+<section id="ch5"><div class="date">2021 年 11月7日</div><h2>11月7日 · 池上稻田，金黃的一天</h2><p>清晨窗邊喝完咖啡上路，樹蔭小路、騎士的影子、寬闊公路一路向東。九點，整片金黃稻田展開：水圳切開稻浪，孤樹站在田中央，路線圖上寫著金城武樹、伯朗大道。換上單車慢慢騎，坐在雙黃線上拍照，稻穗垂頭、雲停在山頭——這一天的風是稻香的，速度也慢了下來。離開稻田前，再到大池豆皮店吃一份剛起鍋的豆皮。</p><div class="grid"><figure><img src="images/moto-146.jpg" alt="清晨窗邊三人喝咖啡，街景在身後" loading="lazy"><figcaption>清晨窗邊三人喝咖啡，街景在身後<span>2021-11-07 07:15</span></figcaption></figure>
+<figure><img src="images/moto-147.jpg" alt="騎士影子落在柏油路上，伴著前行" loading="lazy"><figcaption>騎士影子落在柏油路上，伴著前行<span>2021-11-07 08:07</span></figcaption></figure>
+<figure><img src="images/moto-148.jpg" alt="公路向右彎去，藍天下綠坡連綿" loading="lazy"><figcaption>公路向右彎去，藍天下綠坡連綿<span>2021-11-07 08:30</span></figcaption></figure>
+<figure><img src="images/moto-149.jpg" alt="路旁大樹投下長影，山丘綠意濃" loading="lazy"><figcaption>路旁大樹投下長影，山丘綠意濃<span>2021-11-07 08:30</span></figcaption></figure>
+<figure><img src="images/moto-150.jpg" alt="枝葉影子鋪滿車道，像天然遮陽棚" loading="lazy"><figcaption>枝葉影子鋪滿車道，像天然遮陽棚<span>2021-11-07 08:30</span></figcaption></figure>
+<figure><img src="images/moto-151.jpg" alt="筆直公路通向天際，紅色立牌在左" loading="lazy"><figcaption>筆直公路通向天際，紅色立牌在左<span>2021-11-07 08:34</span></figcaption></figure>
+<figure><img src="images/moto-152.jpg" alt="電線桿立在田邊，山巒罩著薄雲" loading="lazy"><figcaption>電線桿立在田邊，山巒罩著薄雲<span>2021-11-07 09:00</span></figcaption></figure>
+<figure><img src="images/moto-153.jpg" alt="三位兄弟在稻田前自拍，笑容燦爛" loading="lazy"><figcaption>三位兄弟在稻田前自拍，笑容燦爛<span>2021-11-07 09:02</span></figcaption></figure>
+<figure><img src="images/moto-154.jpg" alt="近距離自拍一人張嘴說話，田野在後" loading="lazy"><figcaption>近距離自拍一人張嘴說話，田野在後<span>2021-11-07 09:02</span></figcaption></figure>
+<figure><img src="images/moto-155.jpg" alt="一人轉頭大笑，另外兩人看著鏡頭" loading="lazy"><figcaption>一人轉頭大笑，另外兩人看著鏡頭<span>2021-11-07 09:02</span></figcaption></figure>
+<figure><img src="images/moto-156.jpg" alt="路線圖標出金城武樹與伯朗大道地標" loading="lazy"><figcaption>路線圖標出金城武樹與伯朗大道地標<span>2021-11-07 09:16</span></figcaption></figure>
+<figure><img src="images/moto-157.jpg" alt="三棵樹散在田野，大小錯落有致" loading="lazy"><figcaption>三棵樹散在田野，大小錯落有致<span>2021-11-07 09:24</span></figcaption></figure>
+<figure><img src="images/moto-158.jpg" alt="大樹站在路角稻田中，枝葉茂盛" loading="lazy"><figcaption>大樹站在路角稻田中，枝葉茂盛<span>2021-11-07 09:24</span></figcaption></figure>
+<figure><img src="images/moto-159.jpg" alt="稻田路旁大樹下遊客聚集，藍天白雲襯著青山" loading="lazy"><figcaption>稻田路旁大樹下遊客聚集，藍天白雲襯著青山<span>2021-11-07 09:26</span></figcaption></figure>
+<figure><img src="images/moto-160.jpg" alt="金黃田野接著青山，塔影在遠處" loading="lazy"><figcaption>金黃田野接著青山，塔影在遠處<span>2021-11-07 09:27</span></figcaption></figure>
+<figure><img src="images/moto-161.jpg" alt="大樹下有長椅與單車，樹蔭正濃" loading="lazy"><figcaption>大樹下有長椅與單車，樹蔭正濃<span>2021-11-07 09:27</span></figcaption></figure>
+<figure><img src="images/moto-162.jpg" alt="他握自拍桿站在樹下，帽簷遮陽" loading="lazy"><figcaption>他握自拍桿站在樹下，帽簷遮陽<span>2021-11-07 09:27</span></figcaption></figure>
+<figure><img src="images/moto-163.jpg" alt="三位兄弟擠在樹蔭下自拍，枝幹粗壯" loading="lazy"><figcaption>三位兄弟擠在樹蔭下自拍，枝幹粗壯<span>2021-11-07 09:28</span></figcaption></figure>
+<figure><img src="images/moto-164.jpg" alt="三人並肩站在大樹前，粉紅協力車在旁" loading="lazy"><figcaption>三人並肩站在大樹前，粉紅協力車在旁<span>2021-11-07 09:28</span></figcaption></figure>
+<figure><img src="images/moto-165.jpg" alt="三人拉開紅布條：漂丿少年兄環島ING" loading="lazy"><figcaption>三人拉開紅布條：漂丿少年兄環島ING<span>2021-11-07 09:29</span></figcaption></figure>
+<figure><img src="images/moto-166.jpg" alt="協力車排在路邊，筆直道路通向青山" loading="lazy"><figcaption>協力車排在路邊，筆直道路通向青山<span>2021-11-07 09:30</span></figcaption></figure>
+<figure><img src="images/moto-167.jpg" alt="兩位兄弟在大樹前自拍，稻田金黃" loading="lazy"><figcaption>兩位兄弟在大樹前自拍，稻田金黃<span>2021-11-07 09:30</span></figcaption></figure>
+<figure><img src="images/moto-168.jpg" alt="三人貼近鏡頭，背後整片成熟稻田" loading="lazy"><figcaption>三人貼近鏡頭，背後整片成熟稻田<span>2021-11-07 09:31</span></figcaption></figure>
+<figure><img src="images/moto-169.jpg" alt="稻穗特寫佔滿前景，顆粒飽滿垂頭" loading="lazy"><figcaption>稻穗特寫佔滿前景，顆粒飽滿垂頭<span>2021-11-07 09:31</span></figcaption></figure>
+<figure><img src="images/moto-170.jpg" alt="整片金黃平原鋪向山腳，視野開闊" loading="lazy"><figcaption>整片金黃平原鋪向山腳，視野開闊<span>2021-11-07 09:32</span></figcaption></figure>
+<figure><img src="images/moto-171.jpg" alt="直式稻田畫面，山與雲各佔一角" loading="lazy"><figcaption>直式稻田畫面，山與雲各佔一角<span>2021-11-07 09:32</span></figcaption></figure>
+<figure><img src="images/moto-172.jpg" alt="三人站在路中央自拍，道路在身後延伸" loading="lazy"><figcaption>三人站在路中央自拍，道路在身後延伸<span>2021-11-07 09:35</span></figcaption></figure>
+<figure><img src="images/moto-173.jpg" alt="一人抱胸站在右側，三人笑看鏡頭" loading="lazy"><figcaption>一人抱胸站在右側，三人笑看鏡頭<span>2021-11-07 09:35</span></figcaption></figure>
+<figure><img src="images/moto-174.jpg" alt="他坐在雙黃線上，兩旁稻田無邊" loading="lazy"><figcaption>他坐在雙黃線上，兩旁稻田無邊<span>2021-11-07 09:36</span></figcaption></figure>
+<figure><img src="images/moto-175.jpg" alt="他盤腿坐在路心，雲朵佔滿天空" loading="lazy"><figcaption>他盤腿坐在路心，雲朵佔滿天空<span>2021-11-07 09:37</span></figcaption></figure>
+<figure><img src="images/moto-176.jpg" alt="第三位兄弟也坐上雙黃線，姿勢沉穩" loading="lazy"><figcaption>第三位兄弟也坐上雙黃線，姿勢沉穩<span>2021-11-07 09:37</span></figcaption></figure>
+<figure><img src="images/moto-177.jpg" alt="收割前後的田色交界，遠山雲霧繚繞" loading="lazy"><figcaption>收割前後的田色交界，遠山雲霧繚繞<span>2021-11-07 09:40</span></figcaption></figure>
+<figure><img src="images/moto-178.jpg" alt="兩位兄弟騎單車並行，背影朝向田野" loading="lazy"><figcaption>兩位兄弟騎單車並行，背影朝向田野<span>2021-11-07 09:44</span></figcaption></figure>
+<figure><img src="images/moto-179.jpg" alt="從後方跟拍騎車兩人，影子拉得長" loading="lazy"><figcaption>從後方跟拍騎車兩人，影子拉得長<span>2021-11-07 09:44</span></figcaption></figure>
+<figure><img src="images/moto-180.jpg" alt="兩人騎向路旁大樹，雙黃線引著路" loading="lazy"><figcaption>兩人騎向路旁大樹，雙黃線引著路<span>2021-11-07 09:44</span></figcaption></figure>
+<figure><img src="images/moto-181.jpg" alt="收割後的稻茬田，整齊排向遠山" loading="lazy"><figcaption>收割後的稻茬田，整齊排向遠山<span>2021-11-07 09:44</span></figcaption></figure>
+<figure><img src="images/moto-182.jpg" alt="騎車身影漸行漸遠，雲層厚厚鋪天" loading="lazy"><figcaption>騎車身影漸行漸遠，雲層厚厚鋪天<span>2021-11-07 09:44</span></figcaption></figure>
+<figure><img src="images/moto-183.jpg" alt="小路向右彎去，欄杆影子落在路面" loading="lazy"><figcaption>小路向右彎去，欄杆影子落在路面<span>2021-11-07 09:47</span></figcaption></figure>
+<figure><img src="images/moto-184.jpg" alt="筆直灌溉渠切開金綠兩色稻浪" loading="lazy"><figcaption>筆直灌溉渠切開金綠兩色稻浪<span>2021-11-07 09:47</span></figcaption></figure>
+<figure><img src="images/moto-185.jpg" alt="戴帽墨鏡自拍，身後水渠直通稻田盡頭" loading="lazy"><figcaption>戴帽墨鏡自拍，身後水渠直通稻田盡頭<span>2021-11-07 09:47</span></figcaption></figure>
+<figure><img src="images/moto-186.jpg" alt="靠著木欄杆微笑，整片金黃稻田在身後" loading="lazy"><figcaption>靠著木欄杆微笑，整片金黃稻田在身後<span>2021-11-07 09:48</span></figcaption></figure>
+<figure><img src="images/moto-187.jpg" alt="側臉望向稻田，紅黑領巾被風吹起" loading="lazy"><figcaption>側臉望向稻田，紅黑領巾被風吹起<span>2021-11-07 09:48</span></figcaption></figure>
+<figure><img src="images/moto-188.jpg" alt="兩位兄弟騎單車，一人伸手指向田邊" loading="lazy"><figcaption>兩位兄弟騎單車，一人伸手指向田邊<span>2021-11-07 09:48</span></figcaption></figure>
+<figure><img src="images/moto-189.jpg" alt="單車沿著彎道遠去，影子拉得老長" loading="lazy"><figcaption>單車沿著彎道遠去，影子拉得老長<span>2021-11-07 09:48</span></figcaption></figure>
+<figure><img src="images/moto-190.jpg" alt="近處稻穗飽滿，山頭雲帶橫過藍天" loading="lazy"><figcaption>近處稻穗飽滿，山頭雲帶橫過藍天<span>2021-11-07 09:49</span></figcaption></figure>
+<figure><img src="images/moto-191.jpg" alt="老水車立在渠邊，木輪對著藍天稻田" loading="lazy"><figcaption>老水車立在渠邊，木輪對著藍天稻田<span>2021-11-07 09:52</span></figcaption></figure>
+<figure><img src="images/moto-192.jpg" alt="水渠旁望向水車，稻田一路鋪到樹下" loading="lazy"><figcaption>水渠旁望向水車，稻田一路鋪到樹下<span>2021-11-07 09:54</span></figcaption></figure>
+<figure><img src="images/moto-193.jpg" alt="大池豆皮店招牌下，單車機車停成一排" loading="lazy"><figcaption>大池豆皮店招牌下，單車機車停成一排<span>2021-11-07 10:08</span></figcaption></figure>
+<figure><img src="images/moto-194.jpg" alt="豆皮店裡排隊人潮，木箱裝滿剛摘的水果" loading="lazy"><figcaption>豆皮店裡排隊人潮，木箱裝滿剛摘的水果<span>2021-11-07 10:08</span></figcaption></figure>
+<figure><img src="images/moto-195.jpg" alt="離開小店上路，柏油路直通前方樓房" loading="lazy"><figcaption>離開小店上路，柏油路直通前方樓房<span>2021-11-07 10:09</span></figcaption></figure>
+<figure><img src="images/moto-196.jpg" alt="兩位兄弟靠牆邊吃邊聊，餐盒擺上牆頭" loading="lazy"><figcaption>兩位兄弟靠牆邊吃邊聊，餐盒擺上牆頭<span>2021-11-07 10:20</span></figcaption></figure>
+<figure><img src="images/moto-197.jpg" alt="紙盒裡金黃豆皮層層疊，剛起鍋的樣子" loading="lazy"><figcaption>紙盒裡金黃豆皮層層疊，剛起鍋的樣子<span>2021-11-07 10:20</span></figcaption></figure>
+<figure><img src="images/moto-198.jpg" alt="椰子樹下站著吃豆皮，一人笑著舉筷" loading="lazy"><figcaption>椰子樹下站著吃豆皮，一人笑著舉筷<span>2021-11-07 10:21</span></figcaption></figure>
+<figure><img src="images/moto-199.jpg" alt="筷子夾起一片豆皮，旁邊冰飲透著涼氣" loading="lazy"><figcaption>筷子夾起一片豆皮，旁邊冰飲透著涼氣<span>2021-11-07 10:21</span></figcaption></figure></div></section>
+<section id="ch6"><div class="date">2021 年 11月7日</div><h2>11月7日 · 東海岸的風，往花蓮、宜蘭</h2><p>午間到花蓮，香扁食先填飽肚子。下午的路全是海：山海之間自拍、海岸線彎成弧，崖邊公路拉開布條，隧道口與海灣同框，跨上大羊擺個姿勢。傍晚雲層壓低，天色一點一點暗下來，入夜後港邊燈火亮起，長街像一條發光的河。這一夜往宜蘭去，一人一房——打呼的人，今晚誰也不吵誰。</p><div class="grid"><figure><img src="images/moto-200.jpg" alt="紅底白字花蓮香扁食招牌，門口停滿機車" loading="lazy"><figcaption>紅底白字花蓮香扁食招牌，門口停滿機車<span>2021-11-07 13:33</span></figcaption></figure>
+<figure><img src="images/moto-201.jpg" alt="市區街道車流往來，騎樓招牌排向遠山" loading="lazy"><figcaption>市區街道車流往來，騎樓招牌排向遠山<span>2021-11-07 13:33</span></figcaption></figure>
+<figure><img src="images/moto-202.jpg" alt="換個方向看市街，雲層下車燈點點" loading="lazy"><figcaption>換個方向看市街，雲層下車燈點點<span>2021-11-07 13:33</span></figcaption></figure>
+<figure><img src="images/moto-203.jpg" alt="紅碗扁食湯配青菜，湯面浮著蔥花" loading="lazy"><figcaption>紅碗扁食湯配青菜，湯面浮著蔥花<span>2021-11-07 13:50</span></figcaption></figure>
+<figure><img src="images/moto-204.jpg" alt="乾扁食鋪滿海苔絲，紅碗襯得更誘人" loading="lazy"><figcaption>乾扁食鋪滿海苔絲，紅碗襯得更誘人<span>2021-11-07 13:50</span></figcaption></figure>
+<figure><img src="images/moto-205.jpg" alt="三位兄弟山海之間自拍，紅外套站中間" loading="lazy"><figcaption>三位兄弟山海之間自拍，紅外套站中間<span>2021-11-07 15:07</span></figcaption></figure>
+<figure><img src="images/moto-206.jpg" alt="兩山夾出一片海，草地空地靜靜的" loading="lazy"><figcaption>兩山夾出一片海，草地空地靜靜的<span>2021-11-07 15:08</span></figcaption></figure>
+<figure><img src="images/moto-207.jpg" alt="海岸線彎成弧，浪花沿著黑沙灘推進" loading="lazy"><figcaption>海岸線彎成弧，浪花沿著黑沙灘推進<span>2021-11-07 15:48</span></figcaption></figure>
+<figure><img src="images/moto-208.jpg" alt="站在高處望海，草葉在前景輕輕晃" loading="lazy"><figcaption>站在高處望海，草葉在前景輕輕晃<span>2021-11-07 15:48</span></figcaption></figure>
+<figure><img src="images/moto-209.jpg" alt="海邊空地拉起紅布條，機車停在一旁" loading="lazy"><figcaption>海邊空地拉起紅布條，機車停在一旁<span>2021-11-07 15:50</span></figcaption></figure>
+<figure><img src="images/moto-210.jpg" alt="停車空地一排重機，三人布條對著大海" loading="lazy"><figcaption>停車空地一排重機，三人布條對著大海<span>2021-11-07 15:50</span></figcaption></figure>
+<figure><img src="images/moto-211.jpg" alt="崖邊公路拉布條遠景，隧道口與大海同框" loading="lazy"><figcaption>崖邊公路拉布條遠景，隧道口與大海同框<span>2021-11-07 15:50</span></figcaption></figure>
+<figure><img src="images/moto-212.jpg" alt="崖邊公路拉布條，隧道口就在身後" loading="lazy"><figcaption>崖邊公路拉布條，隧道口就在身後<span>2021-11-07 15:50</span></figcaption></figure>
+<figure><img src="images/moto-213.jpg" alt="三位兄弟近距離拉布條，笑臉對著鏡頭" loading="lazy"><figcaption>三位兄弟近距離拉布條，笑臉對著鏡頭<span>2021-11-07 15:50</span></figcaption></figure>
+<figure><img src="images/moto-214.jpg" alt="紅外套自拍伸長手臂，身後整片太平洋" loading="lazy"><figcaption>紅外套自拍伸長手臂，身後整片太平洋<span>2021-11-07 15:51</span></figcaption></figure>
+<figure><img src="images/moto-215.jpg" alt="傍晚海灣彎向遠方，黑沙灘泛著水光" loading="lazy"><figcaption>傍晚海灣彎向遠方，黑沙灘泛著水光<span>2021-11-07 15:51</span></figcaption></figure>
+<figure><img src="images/moto-216.jpg" alt="公路貼著綠崖轉彎，隧道與海灣同框" loading="lazy"><figcaption>公路貼著綠崖轉彎，隧道與海灣同框<span>2021-11-07 15:52</span></figcaption></figure>
+<figure><img src="images/moto-217.jpg" alt="跨上藍紅白冒險車，崖邊隧道當背景" loading="lazy"><figcaption>跨上藍紅白冒險車，崖邊隧道當背景<span>2021-11-07 15:52</span></figcaption></figure>
+<figure><img src="images/moto-218.jpg" alt="趴在車頭探頭笑，安全帽擱在旁邊" loading="lazy"><figcaption>趴在車頭探頭笑，安全帽擱在旁邊<span>2021-11-07 15:52</span></figcaption></figure>
+<figure><img src="images/moto-219.jpg" alt="紅衣騎士跨坐大羊，側身對鏡頭比手勢" loading="lazy"><figcaption>紅衣騎士跨坐大羊，側身對鏡頭比手勢<span>2021-11-07 15:54</span></figcaption></figure>
+<figure><img src="images/moto-220.jpg" alt="大羊車頭正對鏡頭，騎士從風鏡後探臉" loading="lazy"><figcaption>大羊車頭正對鏡頭，騎士從風鏡後探臉<span>2021-11-07 15:54</span></figcaption></figure>
+<figure><img src="images/moto-221.jpg" alt="另一位兄弟跨上大羊，隧道口在身後" loading="lazy"><figcaption>另一位兄弟跨上大羊，隧道口在身後<span>2021-11-07 15:55</span></figcaption></figure>
+<figure><img src="images/moto-222.jpg" alt="陡崖直落海面，浪花在礁石邊碎開" loading="lazy"><figcaption>陡崖直落海面，浪花在礁石邊碎開<span>2021-11-07 16:01</span></figcaption></figure>
+<figure><img src="images/moto-223.jpg" alt="海岸彎道邊停車休息，機車與人影望向大海" loading="lazy"><figcaption>海岸彎道邊停車休息，機車與人影望向大海<span>2021-11-07 16:02</span></figcaption></figure>
+<figure><img src="images/moto-224.jpg" alt="天色漸暗，海面與雲層一起沉下來" loading="lazy"><figcaption>天色漸暗，海面與雲層一起沉下來<span>2021-11-07 16:07</span></figcaption></figure>
+<figure><img src="images/moto-225.jpg" alt="入夜後港邊燈火亮起，山影圍著海灣" loading="lazy"><figcaption>入夜後港邊燈火亮起，山影圍著海灣<span>2021-11-07 17:40</span></figcaption></figure>
+<figure><img src="images/moto-226.jpg" alt="高處俯瞰港區街道，燈串沿著水道排開" loading="lazy"><figcaption>高處俯瞰港區街道，燈串沿著水道排開<span>2021-11-07 17:41</span></figcaption></figure>
+<figure><img src="images/moto-227.jpg" alt="港區廠房燈火通明，夜海在遠處發亮" loading="lazy"><figcaption>港區廠房燈火通明，夜海在遠處發亮<span>2021-11-07 17:42</span></figcaption></figure>
+<figure><img src="images/moto-228.jpg" alt="夜裡俯看燈火長街，像一條發光的河" loading="lazy"><figcaption>夜裡俯看燈火長街，像一條發光的河<span>2021-11-07 17:44</span></figcaption></figure>
+<figure><img src="images/moto-229.jpg" alt="羊舖子攤位前熱氣蒸騰，老闆娘忙著煮羊肉湯" loading="lazy"><figcaption>羊舖子攤位前熱氣蒸騰，老闆娘忙著煮羊肉湯<span>2021-11-07 20:00</span></figcaption></figure>
+<figure><img src="images/moto-230.jpg" alt="羊舖子攤位前三人自拍，黃招牌就在身後" loading="lazy"><figcaption>羊舖子攤位前三人自拍，黃招牌就在身後<span>2021-11-07 20:00</span></figcaption></figure></div></section>
+<section id="ch7"><div class="date">2021 年 11月8日</div><h2>11月8日 · 雨衣、牌樓與回家的路</h2><p>最後一天清晨，窗外是陰雲下的市鎮，國泰大飯店門口集合，雨就這樣跟著上路。濕路面、霧濛濛的山路、便利商店的熱咖啡，北部的濕冷和南台灣的暖陽像兩個季節。中午抵達中正紀念堂，自由廣場牌樓前布條拉得最滿，蹲姿歡呼、勾肩搭背；慶功烤雞吃完，天黑前回到起點，雨衣還沒脫、安全帽抱在懷裡，全員舉手——環島完成。</p><div class="grid"><figure><img src="images/moto-231.jpg" alt="清晨推窗望市鎮，屋頂在陰雲下層層疊" loading="lazy"><figcaption>清晨推窗望市鎮，屋頂在陰雲下層層疊<span>2021-11-08 07:05</span></figcaption></figure>
+<figure><img src="images/moto-232.jpg" alt="飯店早餐炒蛋配清粥，餐墊寫著Welcome" loading="lazy"><figcaption>飯店早餐炒蛋配清粥，餐墊寫著Welcome<span>2021-11-08 07:08</span></figcaption></figure>
+<figure><img src="images/moto-233.jpg" alt="三位兄弟飯店門口自拍，紅柱子在身後" loading="lazy"><figcaption>三位兄弟飯店門口自拍，紅柱子在身後<span>2021-11-08 08:35</span></figcaption></figure>
+<figure><img src="images/moto-234.jpg" alt="國泰大飯店直式招牌，樓下便利商店亮著燈" loading="lazy"><figcaption>國泰大飯店直式招牌，樓下便利商店亮著燈<span>2021-11-08 08:35</span></figcaption></figure>
+<figure><img src="images/moto-235.jpg" alt="雨中上路，濕路面映著灰濛濛的天光" loading="lazy"><figcaption>雨中上路，濕路面映著灰濛濛的天光<span>2021-11-08 08:52</span></figcaption></figure>
+<figure><img src="images/moto-236.jpg" alt="停車場雨衣合照，紅衣與迷彩並肩站" loading="lazy"><figcaption>停車場雨衣合照，紅衣與迷彩並肩站<span>2021-11-08 09:24</span></figcaption></figure>
+<figure><img src="images/moto-237.jpg" alt="三人雨衣自拍，濕地面映著招牌燈影" loading="lazy"><figcaption>三人雨衣自拍，濕地面映著招牌燈影<span>2021-11-08 09:25</span></figcaption></figure>
+<figure><img src="images/moto-238.jpg" alt="雨刷般的水痕裡，路口紅綠燈霧濛濛" loading="lazy"><figcaption>雨刷般的水痕裡，路口紅綠燈霧濛濛<span>2021-11-08 10:05</span></figcaption></figure>
+<figure><img src="images/moto-239.jpg" alt="山路雙黃線被雨洗亮，霧氣罩住前方" loading="lazy"><figcaption>山路雙黃線被雨洗亮，霧氣罩住前方<span>2021-11-08 10:33</span></figcaption></figure>
+<figure><img src="images/moto-240.jpg" alt="便利商店外歇腳，一人仰頭喝咖啡" loading="lazy"><figcaption>便利商店外歇腳，一人仰頭喝咖啡<span>2021-11-08 11:23</span></figcaption></figure>
+<figure><img src="images/moto-241.jpg" alt="三位兄弟超商桌邊自拍，咖啡杯舉在手上" loading="lazy"><figcaption>三位兄弟超商桌邊自拍，咖啡杯舉在手上<span>2021-11-08 11:23</span></figcaption></figure>
+<figure><img src="images/moto-242.jpg" alt="自由廣場牌樓前兩人自拍，笑得開懷" loading="lazy"><figcaption>自由廣場牌樓前兩人自拍，笑得開懷<span>2021-11-08 12:55</span></figcaption></figure>
+<figure><img src="images/moto-243.jpg" alt="三位兄弟牌樓前拉布條，站得筆直" loading="lazy"><figcaption>三位兄弟牌樓前拉布條，站得筆直<span>2021-11-08 12:58</span></figcaption></figure>
+<figure><img src="images/moto-244.jpg" alt="蹲在布條後比姿勢，一人高舉手臂" loading="lazy"><figcaption>蹲在布條後比姿勢，一人高舉手臂<span>2021-11-08 12:59</span></figcaption></figure>
+<figure><img src="images/moto-245.jpg" alt="三人蹲姿全開雙手歡呼，布條拉得最滿" loading="lazy"><figcaption>三人蹲姿全開雙手歡呼，布條拉得最滿<span>2021-11-08 12:59</span></figcaption></figure>
+<figure><img src="images/moto-246.jpg" alt="三人仰頭望天，牌樓在雲下當背景" loading="lazy"><figcaption>三人仰頭望天，牌樓在雲下當背景<span>2021-11-08 13:01</span></figcaption></figure>
+<figure><img src="images/moto-247.jpg" alt="牌樓前低角度擺姿勢，一人單膝跪地望向天空" loading="lazy"><figcaption>牌樓前低角度擺姿勢，一人單膝跪地望向天空<span>2021-11-08 13:01</span></figcaption></figure>
+<figure><img src="images/moto-248.jpg" alt="紅衣抱胸站前景，兩位兄弟在牌樓前" loading="lazy"><figcaption>紅衣抱胸站前景，兩位兄弟在牌樓前<span>2021-11-08 13:01</span></figcaption></figure>
+<figure><img src="images/moto-249.jpg" alt="三位兄弟勾肩搭背，牌樓正好框住笑臉" loading="lazy"><figcaption>三位兄弟勾肩搭背，牌樓正好框住笑臉<span>2021-11-08 13:02</span></figcaption></figure>
+<figure><img src="images/moto-250.jpg" alt="雙手高舉比勝利，三張笑臉擠在牌樓前" loading="lazy"><figcaption>雙手高舉比勝利，三張笑臉擠在牌樓前<span>2021-11-08 13:02</span></figcaption></figure>
+<figure><img src="images/moto-251.jpg" alt="自由廣場牌樓全景下三人揮手比YA，笑得開懷" loading="lazy"><figcaption>自由廣場牌樓全景下三人揮手比YA，笑得開懷<span>2021-11-08 13:02</span></figcaption></figure>
+<figure><img src="images/moto-252.jpg" alt="牆上燈字HAVE A FUN BITE，午餐時間到" loading="lazy"><figcaption>牆上燈字HAVE A FUN BITE，午餐時間到<span>2021-11-08 14:23</span></figcaption></figure>
+<figure><img src="images/moto-253.jpg" alt="燈字倒映木地板，字影晃在腳邊" loading="lazy"><figcaption>燈字倒映木地板，字影晃在腳邊<span>2021-11-08 14:24</span></figcaption></figure>
+<figure><img src="images/moto-254.jpg" alt="戴手套準備分食烤雞，咖啡飲料擺滿桌" loading="lazy"><figcaption>戴手套準備分食烤雞，咖啡飲料擺滿桌<span>2021-11-08 14:27</span></figcaption></figure>
+<figure><img src="images/moto-255.jpg" alt="整隻烤雞油亮立在紙上，皮脆得發光" loading="lazy"><figcaption>整隻烤雞油亮立在紙上，皮脆得發光<span>2021-11-08 14:27</span></figcaption></figure>
+<figure><img src="images/moto-256.jpg" alt="托盤裡薯條飲料配烤雞，慶功餐上桌" loading="lazy"><figcaption>托盤裡薯條飲料配烤雞，慶功餐上桌<span>2021-11-08 14:27</span></figcaption></figure>
+<figure><img src="images/moto-257.jpg" alt="夜幕下機車前拉布條，環島來到尾聲" loading="lazy"><figcaption>夜幕下機車前拉布條，環島來到尾聲<span>2021-11-08 17:27</span></figcaption></figure>
+<figure><img src="images/moto-258.jpg" alt="三人雨衣抱安全帽，白車前比讚合照" loading="lazy"><figcaption>三人雨衣抱安全帽，白車前比讚合照<span>2021-11-08 17:28</span></figcaption></figure>
+<figure><img src="images/moto-259.jpg" alt="最後一張全員舉手歡呼，安全帽抱在懷裡" loading="lazy"><figcaption>最後一張全員舉手歡呼，安全帽抱在懷裡<span>2021-11-08 17:28</span></figcaption></figure></div></section>
+<section id="mood" class="mood"><div class="date">心情寫照</div><h2>漂丿少年兄，風裡去</h2>
+<p>十一月的台灣，一趟環島像走過四個季節。出發的清晨風是涼的，山路的影子還帶著夜的溫度；越往南，陽光越暖，到了海岸邊，連午餐的桌布都是粉紅色的。台東的夜市燈火通明，池上的稻田金黃得不像話，東海岸的風從太平洋直接吹上崖邊公路，把布條吹得獵獵作響。最後一天北上，雨跟著我們進台北，雨衣、濕路面、便利商店的熱咖啡——出發時的涼，變成了回程的冷。</p>
+<p>心情也跟著天氣起伏。第一天是興奮，布條走到哪拉到哪，草莓前、湖邊、木造老屋前，好像不拉一次就少了一個證明；台南的夜舉杯慶祝，台東的夜照著美食地圖一家一家吃，騎了一天的累，全被熱湯和啤酒治好。到了池上，速度慢了下來，換單車、坐雙黃線、看稻穗垂頭，那是整趟最安靜的一段——原來環島不只是趕路，也可以在金黃的田邊，什麼都不想地坐一會兒。</p>
+<p>三個中年男人，騎著機車繞台灣一圈，說穿了就是想證明自己還年輕。布條上寫著「漂丿少年兄」，拉布條的姿勢一站比一站誇張，蹲姿歡呼、披風上身、頭上別花，笑得像回到二十歲。宜蘭那晚一人一房，因為打呼——年輕時擠一間房的瀟灑，現在換成體貼，這也是歲月教的事。</p>
+<p>最後在自由廣場牌樓前，布條拉得最滿；天黑前回到起點，雨衣還沒脫，安全帽抱在懷裡，全員舉手歡呼。四天三夜，新竹到台中、台南、高雄、台東、花蓮、宜蘭、台北、淡水，再回新竹。風吹過西部平原、南台灣的暖意、東海岸的海風與北部的濕冷——我們把台灣的十一月，完整地騎了一遍。少年兄不再少年，但只要還能一起上路，風裡就還有年輕的味道。</p></section>
+<div id="lb"><button id="close">×</button><button id="prev">‹</button><img id="lbimg"><button id="next">›</button><div id="cap"></div></div>
+<script>var imgs=[].slice.call(document.querySelectorAll('figure img')),cur=0,lb=document.getElementById('lb');
+function show(i){cur=(i+imgs.length)%imgs.length;document.getElementById('lbimg').src=imgs[cur].src;document.getElementById('cap').textContent=imgs[cur].alt;lb.style.display='block'}
+imgs.forEach(function(im,i){im.onclick=function(){show(i)}});
+document.getElementById('close').onclick=function(){lb.style.display='none'};
+document.getElementById('prev').onclick=function(e){e.stopPropagation();show(cur-1)};
+document.getElementById('next').onclick=function(e){e.stopPropagation();show(cur+1)};
+document.addEventListener('keydown',function(e){if(lb.style.display!=='block')return;if(e.key==='Escape')lb.style.display='none';if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});</script>
+<script>
+(function(){
+var header=document.querySelector('header');
+if(header){var bg=getComputedStyle(header).backgroundImage;if(bg&&bg!=='none'){document.documentElement.style.setProperty('--hero',bg);header.style.backgroundImage='none';}}
+var bar=document.createElement('div');bar.id='progress';document.body.appendChild(bar);
+var tb=document.createElement('button');tb.id='topBtn';tb.textContent='↑';tb.title='回到頂部';tb.onclick=function(){scrollTo({top:0,behavior:'smooth'})};document.body.appendChild(tb);
+var hd=document.querySelector('header>div,.hero .t');
+addEventListener('scroll',function(){var h=document.documentElement,y=h.scrollTop;bar.style.width=(y/(h.scrollHeight-h.clientHeight)*100)+'%';tb.classList.toggle('show',y>700);if(hd&&y<innerHeight)hd.style.transform='translateY('+(y*.28)+'px)';},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.1});
+document.querySelectorAll('figure,.card').forEach(function(f,i){f.style.transitionDelay=(i%4)*70+'ms';io.observe(f);});
+document.querySelectorAll('section h2,.ch h2').forEach(function(el){io.observe(el);});
+if(matchMedia('(pointer:fine)').matches){document.querySelectorAll('figure,.card').forEach(function(f){
+ f.addEventListener('pointermove',function(e){var r=f.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;f.style.transform='translateY(-6px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg)';});
+ f.addEventListener('pointerleave',function(){f.style.transform='';});
+});}
+var secs=[].slice.call(document.querySelectorAll('section[id]')),links=[].slice.call(document.querySelectorAll('nav a'));
+if(secs.length&&links.length){var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(a){a.classList.toggle('active',a.hash==='#'+e.target.id);});});},{rootMargin:'-35% 0px -55% 0px'});secs.forEach(function(s){io2.observe(s);});}
+})();
+</script>
+</body></html>
